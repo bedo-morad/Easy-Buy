@@ -91,6 +91,6 @@ services/
   order/
   payment/
   notification/
-digrarams/
+diagrams/
 docker-compose.yml
 ```
